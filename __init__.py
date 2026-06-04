@@ -22,7 +22,7 @@ import logging
 import bpy  # pylint: disable=import-error
 from bpy.types import Operator, PropertyGroup
 from bpy.utils import register_class, unregister_class
-from . import common, library, assets, hair, morphing, randomize, file_io, finalize, rig, rigify, pose, prefs, cmedit, toonify, addon_updater_ops
+from . import common, library, assets, hair, morphing, randomize, file_io, finalize, rig, rigify, pose, prefs, cmedit, toonify, addon_updater_ops, lib
 from .lib import charlib, file_preperation, materials
 from .global_logger import setup_logger
 from .about import bl_info as bl_info_about

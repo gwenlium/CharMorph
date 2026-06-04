@@ -13,3 +13,14 @@ charmorph_updater/CharMorph_updater_status.json
 
 # For those developing using visual studio
 /.vs
+
+# SuperCOM local setup: CharMorph downloads these data files at runtime.
+# Keep the addon repository clean while allowing Blender to cache them locally.
+/data/.git*
+/data/characters/
+/data/hair_colors.yaml
+/data/mb_bones.yaml
+/data/shared_lib.blend
+/data/textures/
+/data/tweaks/
+/lib/config.json
